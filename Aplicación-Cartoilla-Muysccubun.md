@@ -1,4 +1,3 @@
-#Aplicación Cartoilla Muysccubun
 La aplicación "Cartoilla Muysccubun" será desarrollada para moviles: Firefox OS, Android y se intentará támbien dejarla para escritorio: Windows y binarios de Linux.
 
 La aplicacióncontara con 5 (cinco) unidades de trabajo:
