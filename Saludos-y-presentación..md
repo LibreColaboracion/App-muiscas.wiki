@@ -1,0 +1,1 @@
+En esta se presentara los saludos, despedidas y frases como: ¿Cómo estas?,¿yo me llamo? etc 
