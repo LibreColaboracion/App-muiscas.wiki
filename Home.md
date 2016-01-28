@@ -1,3 +1,0 @@
-Bienvenidos a la App-muiscas wiki!
-
-Tendremos 5 secciones ...

@@ -1,0 +1,1 @@
+La aplicación "Cartoilla Muysccubun" será desarrollada para moviles: Firefox OS, Android y se intentara tambien dejarla para escritorio: Windows y binarios de Linux. 
