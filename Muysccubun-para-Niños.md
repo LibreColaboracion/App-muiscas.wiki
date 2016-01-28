@@ -1,0 +1,1 @@
+este espacio estará desarrollado por las profesoras del jardin para orientar una sesión del aplicativo al publico más pequeño.
