@@ -39,21 +39,7 @@ Tema:
 Línea de Investigación
 
 Proyectos Público – Privados Para El Desarrollo
-
-Buen día Adriana.
-
-Te enviamos básicamente lo que se debe realizar en el trabajo.
-
-Es un proyecto de investigación con tema sobre el impacto de la inflación en el
-
-alza del salario mínimo.
-
-A continuación te enviaremos información copiada de internet, lo cual es la más
-
-apropiada para que te puedas guiar. Muchas gracias.
-
-Cualquier inquietud por fa házmela saber.
-
+-----
 EL HERALDO MAYO 06
 
 La inflación y su impacto en el aumento del mínimo para 2016
