@@ -10,52 +10,16 @@ Por otro lado los colombianos consideran que el salario es muy poco para cubrir 
 Entre otros de los factores de la economía, los fenómenos naturales tienen un impacto en ella. El alza en algunos de los productos de la canasta familiar ponen sobre la mesa una reflexión sobre la economía del país. Mientras se habla de alianzas empresariales, multinacionales, internacionales; la vida del colombiano de estrato 1 y 2 es la más afectada. 
 Es así que el presente trabajo de investigación pretende realizar una análisis comparativo de salarios latinoamericanos y las implicaciones del alza en la economía del país. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # PLANTEAMIENTO DEL PROBLEMA
 # PREGUNTA PROBLEMA
 
 
 # OBJETIVOS
-
 ## Objetivo General: 
+* Crear una comparacion entre el costo de vida en Colombia y el salario minimo legal vigente para el 2016
 ## Objetivos específicos: 
-
-
+* Comparar el costo de vida de Colombia contra otros dos paises latinoamericanos
+* 
 # FUNDAMENTACIÓN TEÓRICA
 
 
