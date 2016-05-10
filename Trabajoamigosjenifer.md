@@ -18,9 +18,6 @@ Crear una comparación entre el costo de vida en Colombia y el salario mínimo l
 
 PREGUNTA PROBLEMA
 
-
-
-
 OBJETIVOS
 
 
@@ -40,6 +37,7 @@ FUNDAMENTACIÓN TEÓRICA
 Contexto salarial de países latinoamericanos
 
 Aumento salarial colombiano en los últimos 5 años
+Inflación en el salario colombiano
 Costo de vida de Colombia 
 Relación con otros países latinoamericanos
 
@@ -56,6 +54,7 @@ BIBLIOGRAFÍA
 Economía, (2015, 30 de diciembre) Salario mínimo para 2016 quedó en $689.454. Espectador. 	Recuperado de  http://www.elespectador.com/noticias/economia/salario-minimo-2016-quedo-	689454-articulo-608297
 
 Economía, (2016, 22 de enero) 'Aumento del salario mínimo en 7 % desconoce la Constitución' El 	Tiempo. Recuperado de  http://www.eltiempo.com/politica/justicia/procurador-demanda-	aumento-del-salario-minimo/16488890
+
 
 
 
