@@ -17,6 +17,7 @@ Es así que el presente trabajo de investigación pretende realizar una análisi
 # OBJETIVOS
 ## Objetivo General: 
 * Crear una comparacion entre el costo de vida en Colombia y el salario minimo legal vigente para el 2016
+
 ## Objetivos específicos: 
 * Comparar el costo de vida de Colombia contra otros dos paises latinoamericanos
 * 
