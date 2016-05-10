@@ -1,1 +1,2 @@
 * **Inflación:** es el reflejo la disminución del poder adquisitivo de la moneda.
+* **Nivel de vida :** Hace referencia al nivel de confort material que un individuo o grupo aspira o puede lograr obtener.
