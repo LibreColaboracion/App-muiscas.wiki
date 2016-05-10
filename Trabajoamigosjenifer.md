@@ -11,17 +11,17 @@ Entre otros de los factores de la economía, los fenómenos naturales tienen un 
 Es así que el presente trabajo de investigación pretende realizar un informe comparativo de salarios latinoamericanos y las implicaciones del alza en la economía del país. 
 
 
-PLANTEAMIENTO DEL PROBLEMA
+# PLANTEAMIENTO DEL PROBLEMA
 
 Crear una comparación entre el costo de vida en Colombia y el salario mínimo legal vigente para el 2016. 
 
 
-PREGUNTA PROBLEMA
+# PREGUNTA PROBLEMA
 
-OBJETIVOS
+# OBJETIVOS
 
 
-Objetivo General: 
+# Objetivo General: 
 
 Crear una comparación entre el costo de vida en Colombia y el salario mínimo legal vigente para el 2016. 
 Objetivos específicos: 
@@ -32,7 +32,7 @@ Comparar el costo de vida de Colombia en relación con otros dos países latinoa
 
 
 
-FUNDAMENTACIÓN TEÓRICA
+# FUNDAMENTACIÓN TEÓRICA
 
 Contexto salarial de países latinoamericanos
 
@@ -47,10 +47,10 @@ Relación con otros países latinoamericanos
 
 
 
-METODOLOGÍA
+# METODOLOGÍA
 
 
-BIBLIOGRAFÍA
+# BIBLIOGRAFÍA
 
 (Tratar de involucrar material actualizado (2000 – 2015), con fuentes especializadas y reconocidas, así como bibliografía en idiomas diferentes al español – Recuerde las normas APA 6ta edición para este ítem).
 
