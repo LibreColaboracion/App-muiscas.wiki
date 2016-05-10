@@ -37,9 +37,13 @@ FUNDAMENTACIÓN TEÓRICA
 Contexto salarial de países latinoamericanos
 
 Aumento salarial colombiano en los últimos 5 años
+
 Inflación en el salario colombiano
+
 Costo de vida de Colombia 
+
 Relación con otros países latinoamericanos
+
 
 
 
