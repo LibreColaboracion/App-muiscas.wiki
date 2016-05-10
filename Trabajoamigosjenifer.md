@@ -1,6 +1,6 @@
 # Empezamos
 
-Justificación
+## Justificación
 En la cotidianidad colombiana se considera que el salario mínimo1 legal vigente es “bajo”. Sin embargo las personas de a pie no suelen hacer una reflexión con relación a los salarios de países latinoamericanos y tampoco de las consecuencias en la inflación del salario  en un porcentaje más alto con relación al último año.  Es así que el proletariado exige un incremento que dignifique su vida, al mismo tiempo, que le permita incrementar su patrimonio, pero no hay una reflexión que les permita entender la economía de su país.
 Algunas de las declaraciones frente al alza salarial siguen planteando un incremento que mejore la calidad de vida de las personas. En uno de sus artículos, El Tiempo, retoma algunas declaraciones del procurador Ordoñez , quien considera que el salario estipulado para el año 2016, no satisface las necesidades básicas de familia colombiana:
 
@@ -46,28 +46,26 @@ Es así que el presente trabajo de investigación pretende realizar una análisi
 
 
 
-PLANTEAMIENTO DEL PROBLEMA
-PREGUNTA PROBLEMA
+# PLANTEAMIENTO DEL PROBLEMA
+# PREGUNTA PROBLEMA
 
 
+# OBJETIVOS
+
+## Objetivo General: 
+## Objetivos específicos: 
 
 
-OBJETIVOS
-
-Objetivo General: 
-Objetivos específicos: 
-
-
-FUNDAMENTACIÓN TEÓRICA
+# FUNDAMENTACIÓN TEÓRICA
 
 
 
 
 
-METODOLOGÍA
+# METODOLOGÍA
 
 
-BIBLIOGRAFÍA
+# BIBLIOGRAFÍA
 
 (Tratar de involucrar material actualizado (2000 – 2015), con fuentes especializadas y reconocidas, así como bibliografía en idiomas diferentes al español – Recuerde las normas APA 6ta edición para este ítem).
 
