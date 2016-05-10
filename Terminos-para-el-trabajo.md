@@ -1,0 +1,1 @@
+* **Inflación:** es el reflejo la disminución del poder adquisitivo de la moneda.
