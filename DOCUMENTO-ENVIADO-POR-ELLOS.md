@@ -116,7 +116,7 @@ Uno de los puntos críticos de la inflación está relacionado con el efecto que
 
 tener sobre la generación de empleo formal en el país, sin que se afecte el poder
 
-adquisitivo de los trabajadores (cerca del 60% gana un salario mínimo al mes).
+adquisitivo de los trabajadores (***cerca del 60% gana un salario mínimo al mes***).
 
 En diciembre, cuando se reúna la comisión tripartita (gobierno, empresario y
 
@@ -138,13 +138,13 @@ habido un bajo crecimiento de la producción en el país”, señaló Quintero.
 
 Por su parte Remberto Rhenals, profesor de macroeconomía de la Universidad de
 
-Antioquia, sugiere que la inflación debe haber reducido el salario medio real de la
+Antioquia, *sugiere que la inflación debe haber reducido el salario medio real de la
 
 economía durante la mayor parte del año. “A no ser que se decrete un alza del
 
 salario mínimo mayor que la inflación causada, el probable deterioro del mercado
 
-laboral (mayor desempleo) debe frenar el alza del salario real”.
+laboral (mayor desempleo) debe frenar el alza del salario real* ”.
 
 “En 2016 la inflación va a depender principalmente de qué tanto se mantengan los
 
